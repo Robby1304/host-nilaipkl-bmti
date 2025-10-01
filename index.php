@@ -398,6 +398,7 @@ $data_nilai = mysqli_fetch_all($result_nilai, MYSQLI_ASSOC);
                       </tbody>
                   </table>
                   </div>
+                  <p>*Hubungi Admin Untuk Ubah/Hapus Data</p>
               </div>
           </div>
       </div>

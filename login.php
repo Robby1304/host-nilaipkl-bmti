@@ -5,7 +5,7 @@ include "config/app.php";
 if (isset($_POST['login'])) {
     // Ambil response reCAPTCHA
     $recaptchaResponse = $_POST['g-recaptcha-response'];
-    $secretKey = "6LcCO8wrAAAAAMOWQyI-0Pi9NSDhZ__eREvC_Ubt"; // Ganti dengan secret key kamu
+    $secretKey = "6Lf8XdIrAAAAAOJwAXh6sxnBlMqFH0R6I9MVZYl7"; // Ganti dengan secret key kamu
     $userIP = $_SERVER['REMOTE_ADDR'];
 
     // Kirim request ke Google untuk verifikasi
@@ -103,7 +103,7 @@ if (isset($_POST['login'])) {
 
             <!-- reCAPTCHA -->
             <div class="mb-3" style="justify-items:center;">
-                <div class="g-recaptcha" data-sitekey="6LcCO8wrAAAAAFtLwaiC37Bqcge4NIQ8luxyMt7p"></div>
+                <div class="g-recaptcha" data-sitekey="6Lf8XdIrAAAAAJByWqCEnRXLL8VqR7LPuBLGgEDJ"></div>
             </div>
 
             <button class="w-100 btn btn-lg btn-primary rounded-pill" type="submit" name="login">Login</button>

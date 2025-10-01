@@ -25,7 +25,7 @@ if (isset($_POST['update'])) {
     if (update_laporan($_POST) > 0) {
         echo "<script>
                 alert('Data berhasil diupdate!');
-                document.location.href = 'index.php'; // ganti dengan halaman utama kamu
+                document.location.href = 'index.php#datalaporan'; // ganti dengan halaman utama kamu
               </script>";
     } else {
         echo "<script>
